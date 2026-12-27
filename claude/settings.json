@@ -43,9 +43,17 @@
     "pyright-lsp@claude-plugins-official": true,
     "code-simplifier@claude-plugins-official": true,
     "frontend-design@claude-plugins-official": true,
-    "browser-use@claude-plugins-official": true
+    "browser-use@claude-plugins-official": true,
+    "superwhisper@superwhisper": true
   },
-  "extraKnownMarketplaces": {},
+  "extraKnownMarketplaces": {
+    "superwhisper": {
+      "source": {
+        "source": "github",
+        "repo": "superultrainc/superwhisper-claude-code"
+      }
+    }
+  },
   "alwaysThinkingEnabled": true,
   "effortLevel": "high",
   "modelSettings": {
