@@ -65,6 +65,7 @@
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
   "verbose": true,
+  "switchModelsOnFlag": false,
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true
